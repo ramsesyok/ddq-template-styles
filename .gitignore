@@ -1,0 +1,8 @@
+# 発行のたびに DDQ Template が置く・作るもの（examples/ の執筆フォルダ）
+_book/
+.quarto/
+design-doc.pdf
+index.typ
+/examples/*/_extensions/ddq/
+/examples/*/diagrams/mmd-*.svg
+/examples/*/.gitignore

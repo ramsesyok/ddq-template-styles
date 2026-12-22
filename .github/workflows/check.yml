@@ -1,0 +1,19 @@
+# 見本の page_styles/<様式>.typ が styles/<様式>/page-style.typ の写しのままであることを見る
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  copies:
+    name: 見本の様式が原本と同じ
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: diff -u styles/page_border/page-style.typ examples/company/page_styles/page_border.typ
+      - run: diff -u styles/spec_border/page-style.typ examples/company-spec/page_styles/spec_border.typ

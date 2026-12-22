@@ -1,0 +1,4 @@
+*.typ text eol=lf
+*.yml text eol=lf
+*.qmd text eol=lf
+*.md text eol=lf
